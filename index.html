@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>העבודה של ביירון קייטי | נינה</title>
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#fff;--blue:#bfe3ff;--blue2:#8cc6f0;--line:#1c3a52}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--blue);font-family:'Heebo',system-ui,sans-serif;font-size:23px;line-height:1.75;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:var(--ink);line-height:1.25;letter-spacing:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.hero{display:flex;flex-direction:row;align-items:flex-end;gap:6px;max-width:900px;margin:0 auto;padding:28px 22px 0}
+.hero .txt{flex:1;padding-bottom:34px;min-width:0}
+.hero .kick{font-family:'Playfair Display',serif;font-style:italic;color:var(--blue2);font-size:22px;margin:0 0 10px}
+.hero h1{font-size:46px;margin:0 0 14px}
+.hero p{margin:0;font-size:22px}
+.hero .ph{flex:0 0 auto;width:44vw;max-width:237px;position:relative;line-height:0}
+.hero .ph img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);mask-composite:intersect;filter:saturate(.9)}
+.tabs{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:0}
+.tabs a{flex:1;max-width:380px;text-align:center;padding:16px 8px;color:var(--blue2);text-decoration:none;font-family:'Frank Ruhl Libre',serif;font-size:24px;font-weight:700;border-bottom:3px solid transparent}
+.tabs a.on{color:#fff;border-bottom-color:var(--blue)}
+.panel{display:none;padding:34px 0 80px}
+.panel.on{display:block}
+h2{font-size:38px;margin:54px 0 14px}
+h3{font-size:30px;margin:38px 0 10px}
+p{margin:0 0 18px}
+.q{border-top:1px solid var(--line);padding:24px 0 6px;margin-top:26px}
+.q .n{font-family:'Playfair Display',serif;font-style:italic;font-size:60px;line-height:1;color:var(--blue2);display:block}
+.q .qt{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:#fff;font-size:33px;line-height:1.3;margin:6px 0 12px}
+.how{color:var(--blue);margin:0 0 12px}
+.how b{color:#fff;font-weight:700}
+.quote{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;color:#fff;font-size:32px;line-height:1.4;border-right:3px solid var(--blue);padding:4px 18px 4px 0;margin:30px 0}
+.quote small{display:block;color:var(--blue2);font-size:20px;margin-top:6px;font-style:normal;font-family:'Heebo',sans-serif}
+.box{border:1px solid var(--line);padding:18px 20px;margin:22px 0;border-radius:4px}
+.box p:last-child{margin:0}
+.ex{background:#06121b;border:1px solid var(--line);padding:6px 20px 12px;margin:18px 0;border-radius:4px}
+.ex .lab{color:#fff;font-weight:700}
+ol,ul{padding:0 26px 0 0;margin:0 0 18px}
+li{margin-bottom:10px}
+.ws{margin:0;padding:0;list-style:none}
+.ws li{border-top:1px solid var(--line);padding:14px 0}
+.ws .s{color:#fff;font-weight:500}
+.blank{color:var(--blue2)}
+.src{font-size:19px;color:var(--blue2);border-top:1px solid var(--line);margin-top:56px;padding-top:20px}
+.src a{color:var(--blue)}
+a{color:var(--blue)}
+.go{display:inline-block;margin-top:8px;color:#000;background:var(--blue);padding:12px 22px;text-decoration:none;font-weight:700;border-radius:3px;font-size:21px}
+.sq{color:var(--blue2);font-size:21px}
+@media(min-width:700px){body{font-size:24px}.hero h1{font-size:68px}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="txt">
+    <p class="kick">The Work of Byron Katie</p>
+    <h1>העבודה של ביירון קייטי</h1>
+    <p>הספרון המלא בעברית, והמדריך שלך, נינה, לעשות את "העבודה" צעד אחר צעד.</p>
+  </div>
+  <div class="ph"><img src="nina.jpg" width="237" height="711" alt="נינה"></div>
+</header>
+<nav class="tabs" aria-label="לשוניות">
+  <a href="#exercise" id="t-exercise">התרגיל של נינה</a>
+  <a href="#book" id="t-book">הספרון המלא</a>
+</nav>
+<main class="wrap">
+<section class="panel" id="p-exercise">
+
+<h2>המדריך שלך, צעד אחר צעד</h2>
+<p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. כל מה שצריך הוא עט, דף, ועשר דקות של שקט.</p>
+<div class="quote">שפטי את רעך, כתבי את זה.<br>שאלי ארבע שאלות, הפכי את זה.<small>ביירון קייטי</small></div>
+
+<h3>לפני שמתחילות</h3>
+<ol>
+<li>קחי עט ודף. אפשר גם את דף העבודה המודפס.</li>
+<li>שבי במקום שקט, עצמי עיניים, וחכי שתעלה סיטואציה שבה כעסת, נפגעת או התאכזבת ממישהו.</li>
+<li>בחרי מישהו שעדיין לא סלחת לו עד הסוף. מכאן ההתחלה הכי חזקה.</li>
+<li>עדיין לא כותבים על עצמך. כותבים על האדם האחר.</li>
+</ol>
+
+<h2>שלב 1: דף העבודה "ושפטת את רעך"</h2>
+<p>זה דף עם שש שאלות. עונים עליהן במשפטים קצרים ופשוטים. אל תנסי להיות נחמדה, רוחנית או הוגנת. תכתבי בדיוק מה חשבת באותו רגע, קטנוני, ילדותי ושיפוטי. זה המקום היחיד שבו מותר לך לצעוק על הדף.</p>
+<ol class="ws">
+<li><span class="s">1. מי מכעיס, מבלבל, מצער או מאכזב אותך בסיטואציה הזאת, ולמה?</span><br><span class="blank">אני כועסת על (שם) בגלל ש...</span></li>
+<li><span class="s">2. איך היית רוצה שהוא ישתנה? מה את רוצה שיעשה?</span><br><span class="blank">אני רוצה ש(שם)...</span></li>
+<li><span class="s">3. איזו עצה היית נותנת לו בסיטואציה הזאת?</span><br><span class="blank">(שם) צריך או לא צריך...</span></li>
+<li><span class="s">4. מה את צריכה שהוא יחשוב, יגיד, ירגיש או יעשה כדי שתהיי מאושרת בסיטואציה הזאת?</span><br><span class="blank">אני צריכה ש(שם)...</span></li>
+<li><span class="s">5. מה את חושבת עליו בסיטואציה הזאת? ערכי רשימה.</span><br><span class="blank">(שם) הוא...</span></li>
+<li><span class="s">6. מה בסיטואציה הזאת את לעולם לא רוצה לחוות שוב?</span><br><span class="blank">אני לעולם לא רוצה...</span></li>
+</ol>
+<div class="box"><p>טיפ: בסעיף 1 כתבי את מה שהכי מרגיז אותך באדם הזה. בסעיפים 2 עד 6 תישארי בתוך אותה סיטואציה. בסעיף 3 העצה צריכה להיות מדויקת ומעשית, שלב אחר שלב. בסעיף 4 בדקי: אם הצורך יתמלא, האם תהיי באמת מאושרת, או שהכאב רק יפסיק?</p></div>
+
+<h2>שלב 2: ארבע השאלות</h2>
+<p>לוקחים משפט אחד מהדף, ומעמידים אותו מול ארבע השאלות, אחת אחרי השנייה. תתחילי מהמשפט הראשון שכתבת. כשמסיימים אותו, ממשיכים למשפט הבא.</p>
+<p>אל תמהרי. שאלי, שתקי, וחכי לתשובה שעולה מבפנים.</p>
+
+<div class="q"><span class="n">1</span><div class="qt">האם זאת האמת?</div>
+<p class="how"><b>מה זה אומר:</b> האם המשפט שכתבת נכון, במציאות, עכשיו?</p>
+<p class="how"><b>איך עונים:</b> במילה אחת, כן או לא. אם יש לך "כי" או "אבל", זו כבר לא התשובה. עני שוב, במילה אחת. אם התשובה לא, עוברים ישר לשאלה 3.</p></div>
+
+<div class="q"><span class="n">2</span><div class="qt">האם את יכולה לדעת בוודאות שזאת האמת?</div>
+<p class="how"><b>מה זה אומר:</b> גם אם נראה לך ברור לגמרי, האם את באמת יכולה להיות בטוחה במאה אחוז?</p>
+<p class="how"><b>איך עונים:</b> שוב כן או לא. "לא" היא תשובה טובה ונכונה, והיא אפילו הפתעה נעימה. אם עדיין כן, זה בסדר, ממשיכים.</p></div>
+
+<div class="q"><span class="n">3</span><div class="qt">איך את מגיבה, מה קורה, כשאת מאמינה למחשבה הזאת?</div>
+<p class="how"><b>מה זה אומר:</b> מה המחשבה הזאת עושה לך ולאנשים שסביבך?</p>
+<p class="how"><b>איך עונים:</b> כתבי רשימה. מה את מרגישה בגוף? מה את אומרת לו, ומה את עושה? איך את מתייחסת אליו, ואיך את מתייחסת לעצמך? אילו תמונות עולות מהעבר ומהעתיד? האם עולה צורך לאכול, לקנות, לגלול בטלפון או לברוח? והאם המחשבה הזאת מביאה שלווה או מתח?</p></div>
+
+<div class="q"><span class="n">4</span><div class="qt">מי תהיי ללא המחשבה?</div>
+<p class="how"><b>מה זה אומר:</b> איך היית בסיטואציה הזאת אילו לא הייתה לך בכלל היכולת לחשוב את המחשבה?</p>
+<p class="how"><b>איך עונים:</b> עצמי עיניים ודמייני אותו עושה בדיוק את אותו הדבר, אבל בלי המחשבה. מה את רואה? מה את מרגישה כלפיו? מה עדיף, איתה או בלעדיה? "אני לא יודעת" היא תשובה לגיטימית.</p></div>
+
+<h2>שלב 3: ההיפוכים</h2>
+<p>עכשיו הופכים את המשפט המקורי. כותבים אותו מחדש בכיוון ההפוך, ובודקים אם גם ההפך נכון, באותה מידה או יותר.</p>
+<div class="q"><span class="n">א</span><div class="qt">היפוך לעצמי</div>
+<p class="how">במקום השם של האדם, כתבי "אני". במקום "הוא" או "היא", כתבי "אני".</p></div>
+<div class="q"><span class="n">ב</span><div class="qt">היפוך לאחר</div>
+<p class="how">מחליפים בין הנושא למושא. "הוא לא מקשיב לי" הופך ל"אני לא מקשיבה לו".</p></div>
+<div class="q"><span class="n">ג</span><div class="qt">היפוך להפך</div>
+<p class="how">הופכים את המשפט ב־180 מעלות, להפך הגמור שלו.</p></div>
+
+<h3>איך מוצאים שלוש דוגמאות</h3>
+<ol>
+<li>קראי את ההיפוך בקול, והחזירי את עצמך לאותה סיטואציה בדיוק.</li>
+<li>שאלי: "איפה זה נכון? מתי, בסיטואציה הזאת, זה קרה?"</li>
+<li>מצאי לפחות שלוש דוגמאות ספציפיות ואמיתיות. אם הדוגמה לא ממש נכונה, אל תכריחי אותה.</li>
+<li>זה לא כדי להאשים את עצמך או להרגיש אשמה. זה כדי לגלות אפשרויות שמביאות לך שלווה.</li>
+</ol>
+<div class="box"><p>לא לכל משפט יש שלושה היפוכים, ולפעמים יש יותר. היפוך שלא נשמע הגיוני, לא צריך לכפות. כל היפוך מתחילים מהמשפט המקורי.</p></div>
+
+<h3>המשפט השישי הוא יוצא דופן</h3>
+<p>"אני לעולם לא רוצה..." הופך ל"אני מוכנה ש..." ול"אני מצפה בכליון עיניים ל...". למשל, "אני לעולם לא רוצה שפול ישקר לי שוב" הופך ל"אני מוכנה שפול ישקר לי שוב" ול"אני מצפה בכליון עיניים שפול ישקר לי שוב". גם כאן מחפשים שלוש דוגמאות לכל היפוך.</p>
+
+<h2>דוגמה מלאה</h2>
+<p>ביירון קייטי כתבה על בעלה השני, פול. המשפט שנחקר כאן: <b style="color:#fff">"פול לא מקשיב לי"</b>.</p>
+<div class="ex"><p><span class="lab">שאלה 1. האם זאת האמת?</span><br>כן.</p></div>
+<div class="ex"><p><span class="lab">שאלה 2. האם אני יכולה לדעת בוודאות שזאת האמת?</span><br>האם אי פעם אפשר לדעת בוודאות מתי מישהו מקשיב ומתי לא? אולי הוא מקשיב גם כשנדמה לי שלא. התשובה היא לא.</p></div>
+<div class="ex"><p><span class="lab">שאלה 3. איך אני מגיבה כשאני מאמינה שפול לא מקשיב לי?</span><br>אני מרגישה תסכול ובחילה. אני נועצת בו מבט. אני קוטעת אותו. אני מענישה אותו, מתעלמת ממנו ומאבדת את הסבלנות. אני מדברת יותר מהר ויותר חזק ומנסה להכריח אותו להקשיב. אני נסגרת, מתבודדת, צופה בטלוויזיה ימים שלמים, ומרגישה מדוכאת, נפרדת, מלאת תרעומת ובודדה.</p></div>
+<div class="ex"><p><span class="lab">שאלה 4. מי הייתי בלי המחשבה שפול לא מקשיב לי?</span><br>אני עוצמת עיניים ומדמיינת אותו לא מקשיב, אבל בלי המחשבה שהוא לא מקשיב ושהוא בכלל צריך להקשיב. אני רואה אותו כמו שהוא. אני רגועה, ויכולה להבין את המצב ולפעול בצורה נכונה.</p></div>
+<div class="ex"><p><span class="lab">היפוך לעצמי: "אני לא מקשיבה לעצמי"</span><br>דוגמה אחת: באותה סיטואציה איבדתי שליטה רגשית והלב שלי דפק חזק.</p></div>
+<div class="ex"><p><span class="lab">היפוך לאחר: "אני לא מקשיבה לפול"</span><br>למצוא שלוש דוגמאות לכך שלא הקשבתי לו, מהנקודה שלו. וכשאני חושבת שהוא לא מקשיב לי, האם אני מקשיבה לו?</p></div>
+<div class="ex"><p><span class="lab">היפוך להפך: "פול כן מקשיב לי"</span><br>דוגמה: הוא כיבה את הסיגריה. אולי הוא ידליק עוד אחת בעוד חמש דקות, אבל באותו רגע, אף שאמר לי שלא אכפת לו מהבריאות שלו, הוא כנראה הקשיב.</p></div>
+<p>אחרי ההיפוכים ממשיכים באותה דרך למשפט הבא בדף העבודה, ואחריו לכל המשפטים האחרים.</p>
+
+<p><a class="go" href="#book">לספרון המלא בעברית</a></p>
+<p class="src">הדוגמה והניסוח של ארבע השאלות והיפוכים מבוססים על "העבודה" של ביירון קייטי, thework.com. דף העבודה להדפסה: <a href="https://www.thework.org.il/_files/ugd/6d5248_3fc3986dbece431489ac131077fcfd54.pdf">דף העבודה בעברית באתר העבודה בישראל</a>.</p>
+
+</section>
+<section class="panel" id="p-book">
+<h2>הספרון, בעברית</h2><p>התרגום בעבודה. עוד רגע זה כאן.</p>
+</section>
+</main>
+<script>
+(function(){
+  function show(){
+    var h=(location.hash||'#exercise').replace('#','');
+    if(h!=='book'&&h!=='exercise')h='exercise';
+    ['book','exercise'].forEach(function(k){
+      document.getElementById('p-'+k).classList.toggle('on',k===h);
+      document.getElementById('t-'+k).classList.toggle('on',k===h);
+    });
+    document.title=(h==='book'?'הספרון המלא':'התרגיל של נינה')+' | העבודה של ביירון קייטי';
+  }
+  window.addEventListener('hashchange',function(){show();var t=document.querySelector('.tabs');window.scrollTo(0,t.offsetTop);});
+  show();
+})();
+<\/script>
+</body>
+</html>
