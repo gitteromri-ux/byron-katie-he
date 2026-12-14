@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
-<head>
+<head><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>להציל את מה שנשאר | מדריך ביירון קייטי לנינה</title>
@@ -97,7 +97,7 @@ a{color:var(--blue)}
 <section class="panel" id="p-exercise"><div id="ex-host"></div><div hidden>
 <div class="step" data-t="לפני שמתחילות">
 <h2>לפני שמתחילות</h2>
-<div class="vid side"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
+<div class="vid side"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg?v=1797282496"><source src="nina.mp4?v=1797282496" type="video/mp4"></video></div>
 <div class="quote">שפטי את רעך, כתבי את זה.<br>שאלי ארבע שאלות, הפכי את זה.<small>ביירון קייטי</small></div>
 <p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. את צריכה עט, דף, ועשר דקות של שקט.</p>
 <ol>
@@ -452,6 +452,9 @@ a{color:var(--blue)}
 (function(){var v=document.getElementById('ninavid');if(!v)return;function p(){var r=v.getBoundingClientRect();if(r.width>0&&r.top<innerHeight&&r.bottom>0){v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){});}}
 ['click','hashchange','scroll','touchend'].forEach(function(e){addEventListener(e,function(){setTimeout(p,150)},{passive:true})});setTimeout(p,300);
 if('IntersectionObserver'in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)p();})}).observe(v);}})();
+
+(function(){var cur='1797282496';function chk(){fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.v&&j.v!==cur){location.replace(location.pathname+'?v='+j.v+location.hash);}}).catch(function(){});}
+setInterval(chk,20000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chk();});})();
 </script>
 </body>
 </html>

@@ -44,3 +44,6 @@
 (function(){var v=document.getElementById('ninavid');if(!v)return;function p(){var r=v.getBoundingClientRect();if(r.width>0&&r.top<innerHeight&&r.bottom>0){v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){});}}
 ['click','hashchange','scroll','touchend'].forEach(function(e){addEventListener(e,function(){setTimeout(p,150)},{passive:true})});setTimeout(p,300);
 if('IntersectionObserver'in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)p();})}).observe(v);}})();
+
+(function(){var cur='1797282496';function chk(){fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.v&&j.v!==cur){location.replace(location.pathname+'?v='+j.v+location.hash);}}).catch(function(){});}
+setInterval(chk,20000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chk();});})();
