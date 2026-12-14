@@ -9,50 +9,68 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#000;--ink:#fff;--blue:#bfe3ff;--blue2:#8cc6f0;--line:#1c3a52}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--blue);font-family:'Heebo',system-ui,sans-serif;font-size:23px;line-height:1.75;overflow-x:hidden}
-h1,h2,h3,.disp{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:var(--ink);line-height:1.25;letter-spacing:0}
-.wrap{max-width:760px;margin:0 auto;padding:0 22px}
-.hero{display:flex;flex-direction:row;align-items:flex-end;gap:6px;max-width:900px;margin:0 auto;padding:28px 22px 0}
-.hero .txt{flex:1;padding-bottom:34px;min-width:0}
-.hero .kick{font-family:'Playfair Display',serif;font-style:italic;color:var(--blue2);font-size:22px;margin:0 0 10px}
-.hero h1{font-size:50px;margin:0 0 14px}
-.hero p.sub{margin:0;font-size:24px;color:var(--blue)}
-.hero .ph{flex:0 0 auto;width:44vw;max-width:237px;position:relative;line-height:0}
-.hero .ph img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);mask-composite:intersect;filter:saturate(.9)}
-.tabs{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:0}
-.tabs a{flex:1;max-width:380px;text-align:center;padding:16px 8px;color:var(--blue2);text-decoration:none;font-family:'Frank Ruhl Libre',serif;font-size:24px;font-weight:700;border-bottom:3px solid transparent}
+:root{--bg:#000;--ink:#fff;--blue:#bfe3ff;--blue2:#8cc6f0;--line:#1b3447;--soft:#07131c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--blue);font-family:'Heebo',system-ui,sans-serif;font-size:22px;line-height:1.7;overflow-x:hidden;font-weight:400}
+h1,h2,h3,.disp{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:var(--ink);line-height:1.22;margin:0}
+.hero{display:flex;align-items:flex-end;gap:4px;max-width:920px;margin:0 auto;padding:26px 24px 0}
+.hero .txt{flex:1;min-width:0;padding-bottom:36px}
+.hero h1{font-size:50px;margin:0 0 16px}
+.hero p.sub{margin:0;font-size:23px;color:var(--blue);border-top:1px solid var(--line);padding-top:14px;display:inline-block}
+.hero .ph{flex:0 0 auto;width:44vw;max-width:237px;line-height:0}
+.hero .ph img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);mask-composite:intersect}
+.tabs{position:sticky;top:0;z-index:20;background:#000;border-bottom:1px solid var(--line);display:flex;justify-content:center}
+.tabs a{flex:1;max-width:400px;text-align:center;padding:17px 8px;color:var(--blue2);text-decoration:none;font-family:'Frank Ruhl Libre',serif;font-size:23px;font-weight:700;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tabs a.on{color:#fff;border-bottom-color:var(--blue)}
-.panel{display:none;padding:34px 0 80px}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.panel{display:none;padding:0 0 30px}
 .panel.on{display:block}
-h2{font-size:38px;margin:54px 0 14px}
-h3{font-size:30px;margin:38px 0 10px}
+.prog{padding:22px 0 0}
+.prog .row{display:flex;justify-content:space-between;align-items:baseline;color:var(--blue2);font-size:19px}
+.prog .bar{height:2px;background:var(--line);margin-top:10px;position:relative}
+.prog .bar i{position:absolute;right:0;top:0;bottom:0;background:var(--blue);transition:width .3s}
+.screen{padding:34px 0 20px;min-height:52vh}
+.screen h2{font-size:38px;margin:0 0 22px}
+.screen h3{font-size:29px;margin:30px 0 10px}
+.kick{color:var(--blue2);font-size:19px;margin:0 0 10px}
+.big{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:84px;line-height:.9;color:var(--blue2);display:block;margin-bottom:8px}
+.qt{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:#fff;font-size:35px;line-height:1.28;margin:0 0 26px}
 p{margin:0 0 18px}
-.q{border-top:1px solid var(--line);padding:24px 0 6px;margin-top:26px}
-.q .n{font-family:'Playfair Display',serif;font-style:italic;font-size:60px;line-height:1;color:var(--blue2);display:block}
-.q .qt{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:#fff;font-size:33px;line-height:1.3;margin:6px 0 12px}
-.how{color:var(--blue);margin:0 0 12px}
-.how b{color:#fff;font-weight:700}
-.quote{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;color:#fff;font-size:32px;line-height:1.4;border-right:3px solid var(--blue);padding:4px 18px 4px 0;margin:30px 0}
-.quote small{display:block;color:var(--blue2);font-size:20px;margin-top:6px;font-style:normal;font-family:'Heebo',sans-serif}
-.box{border:1px solid var(--line);padding:18px 20px;margin:22px 0;border-radius:4px}
-.box p:last-child{margin:0}
-.ex{background:#06121b;border:1px solid var(--line);padding:6px 20px 12px;margin:18px 0;border-radius:4px}
-.ex .lab{color:#fff;font-weight:700}
-ol,ul{padding:0 26px 0 0;margin:0 0 18px}
+.lbl{display:block;color:#fff;font-weight:700;font-size:19px;margin-bottom:2px}
+.blk{border-top:1px solid var(--line);padding:18px 0 4px}
+.quote{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;color:#fff;font-size:31px;line-height:1.4;border-right:2px solid var(--blue);padding:2px 20px 2px 0;margin:8px 0 26px}
+.quote small{display:block;color:var(--blue2);font-size:19px;margin-top:8px;font-style:normal;font-family:'Heebo',sans-serif}
+.note{border:1px solid var(--line);padding:16px 18px;margin:22px 0;background:var(--soft);font-size:20px}
+.note p:last-child{margin:0}
+ol,ul{padding:0 24px 0 0;margin:0 0 18px}
 li{margin-bottom:10px}
-.ws{margin:0;padding:0;list-style:none}
-.ws li{border-top:1px solid var(--line);padding:14px 0}
-.ws .s{color:#fff;font-weight:500}
-.blank{color:var(--blue2)}
-.src{font-size:19px;color:var(--blue2);border-top:1px solid var(--line);margin-top:56px;padding-top:20px}
+ol.ws{list-style:none;padding:0;margin:0}
+ol.ws li{border-top:1px solid var(--line);padding:16px 0;margin:0}
+.ws .s{color:#fff}
+.ws .b{color:var(--blue2);font-size:20px}
+.ex{border-top:1px solid var(--line);padding:16px 0 4px}
+.nav{position:sticky;bottom:0;z-index:10;display:flex;gap:12px;padding:14px 0 calc(14px + env(safe-area-inset-bottom));background:linear-gradient(to top,#000 78%,rgba(0,0,0,0))}
+.btn{flex:1;min-height:62px;font-family:'Heebo',sans-serif;font-size:22px;font-weight:700;border-radius:3px;border:1px solid var(--blue);background:transparent;color:var(--blue);cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 10px}
+.btn.pri{background:var(--blue);color:#000}
+.btn.dis{opacity:.3;pointer-events:none}
+.btn.wide{flex:2}
+.idx{list-style:none;padding:0;margin:0}
+.idx li{margin:0;border-top:1px solid var(--line)}
+.idx li:last-child{border-bottom:1px solid var(--line)}
+.idx a{display:flex;align-items:center;gap:16px;padding:20px 2px;color:#fff;text-decoration:none;min-height:72px}
+.idx .no{font-family:'Playfair Display',serif;font-style:italic;font-size:32px;color:var(--blue2);width:48px;flex:0 0 48px;text-align:center}
+.idx .tt{flex:1;font-family:'Frank Ruhl Libre',serif;font-weight:500;font-size:25px;line-height:1.3}
+.idx .ar{color:var(--blue2);font-size:26px}
+.chap-body h3{font-size:28px}
+.src{font-size:18px;color:var(--blue2);border-top:1px solid var(--line);margin-top:34px;padding-top:16px}
 .src a{color:var(--blue)}
+.pad{height:8px}
+.bhead{padding-top:34px}
+.bhead h2{font-size:42px;margin:0 0 12px}
+.bhead p{margin:0 0 28px}
 a{color:var(--blue)}
-.go{display:inline-block;margin-top:8px;color:#000;background:var(--blue);padding:12px 22px;text-decoration:none;font-weight:700;border-radius:3px;font-size:21px}
-.sq{color:var(--blue2);font-size:21px}
-@media(min-width:700px){body{font-size:24px}.hero h1{font-size:68px}.hero{padding-top:48px}}
+@media(min-width:700px){body{font-size:24px}.hero h1{font-size:72px}.hero{padding-top:48px}.screen h2{font-size:46px}}
 </style>
 </head>
 <body>
@@ -68,106 +86,146 @@ a{color:var(--blue)}
   <a href="#book" id="t-book">הספרון המלא</a>
 </nav>
 <main class="wrap">
-<section class="panel" id="p-exercise">
+<section class="panel" id="p-exercise"><div id="ex-host"></div><div hidden>
 
-<h2>המדריך שלך, צעד אחר צעד</h2>
-<p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. כל מה שצריך הוא עט, דף, ועשר דקות של שקט.</p>
+<div class="step" data-t="לפני שמתחילות">
+<h2>לפני שמתחילות</h2>
 <div class="quote">שפטי את רעך, כתבי את זה.<br>שאלי ארבע שאלות, הפכי את זה.<small>ביירון קייטי</small></div>
-
-<h3>לפני שמתחילות</h3>
+<p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. את צריכה עט, דף, ועשר דקות של שקט.</p>
 <ol>
-<li>קחי עט ודף. אפשר גם את דף העבודה המודפס.</li>
 <li>שבי במקום שקט, עצמי עיניים, וחכי שתעלה סיטואציה שבה כעסת, נפגעת או התאכזבת ממישהו.</li>
-<li>בחרי מישהו שעדיין לא סלחת לו עד הסוף. מכאן ההתחלה הכי חזקה.</li>
+<li>בחרי מישהו שעדיין לא סלחת לו עד הסוף. משם ההתחלה הכי חזקה.</li>
 <li>עדיין לא כותבים על עצמך. כותבים על האדם האחר.</li>
 </ol>
+</div>
 
-<h2>שלב 1: דף העבודה "ושפטת את רעך"</h2>
-<p>זה דף עם שש שאלות. עונים עליהן במשפטים קצרים ופשוטים. אל תנסי להיות נחמדה, רוחנית או הוגנת. תכתבי בדיוק מה חשבת באותו רגע, קטנוני, ילדותי ושיפוטי. זה המקום היחיד שבו מותר לך לצעוק על הדף.</p>
+<div class="step" data-t="דף העבודה">
+<h2>דף העבודה "ושפטת את רעך"</h2>
+<p>שש שאלות. עונים במשפטים קצרים ופשוטים, בדיוק כמו שחשבת באותו רגע, קטנוני, ילדותי ושיפוטי. אל תנסי להיות נחמדה, רוחנית או הוגנת.</p>
 <ol class="ws">
-<li><span class="s">1. מי מכעיס, מבלבל, מצער או מאכזב אותך בסיטואציה הזאת, ולמה?</span><br><span class="blank">אני כועסת על (שם) בגלל ש...</span></li>
-<li><span class="s">2. איך היית רוצה שהוא ישתנה? מה את רוצה שיעשה?</span><br><span class="blank">אני רוצה ש(שם)...</span></li>
-<li><span class="s">3. איזו עצה היית נותנת לו בסיטואציה הזאת?</span><br><span class="blank">(שם) צריך או לא צריך...</span></li>
-<li><span class="s">4. מה את צריכה שהוא יחשוב, יגיד, ירגיש או יעשה כדי שתהיי מאושרת בסיטואציה הזאת?</span><br><span class="blank">אני צריכה ש(שם)...</span></li>
-<li><span class="s">5. מה את חושבת עליו בסיטואציה הזאת? ערכי רשימה.</span><br><span class="blank">(שם) הוא...</span></li>
-<li><span class="s">6. מה בסיטואציה הזאת את לעולם לא רוצה לחוות שוב?</span><br><span class="blank">אני לעולם לא רוצה...</span></li>
+<li><span class="s">1. מי מכעיס, מבלבל, מצער או מאכזב אותך בסיטואציה הזאת, ולמה?</span><br><span class="b">אני כועסת על (שם) בגלל ש...</span></li>
+<li><span class="s">2. איך היית רוצה שהוא ישתנה? מה את רוצה שיעשה?</span><br><span class="b">אני רוצה ש(שם)...</span></li>
+<li><span class="s">3. איזו עצה היית נותנת לו בסיטואציה הזאת?</span><br><span class="b">(שם) צריך או לא צריך...</span></li>
+<li><span class="s">4. מה את צריכה שהוא יחשוב, יגיד, ירגיש או יעשה כדי שתהיי מאושרת בסיטואציה הזאת?</span><br><span class="b">אני צריכה ש(שם)...</span></li>
+<li><span class="s">5. מה את חושבת עליו בסיטואציה הזאת? ערכי רשימה.</span><br><span class="b">(שם) הוא...</span></li>
+<li><span class="s">6. מה בסיטואציה הזאת את לעולם לא רוצה לחוות שוב?</span><br><span class="b">אני לעולם לא רוצה...</span></li>
 </ol>
-<div class="box"><p>טיפ: בסעיף 1 כתבי את מה שהכי מרגיז אותך באדם הזה. בסעיפים 2 עד 6 תישארי בתוך אותה סיטואציה. בסעיף 3 העצה צריכה להיות מדויקת ומעשית, שלב אחר שלב. בסעיף 4 בדקי: אם הצורך יתמלא, האם תהיי באמת מאושרת, או שהכאב רק יפסיק?</p></div>
+<div class="note"><p>בסעיף 1 כתבי מה שהכי מרגיז אותך באדם הזה. בסעיפים 2 עד 6 הישארי באותה סיטואציה. העצה בסעיף 3 צריכה להיות מעשית ומפורטת, שלב אחר שלב.</p></div>
+</div>
 
-<h2>שלב 2: ארבע השאלות</h2>
-<p>לוקחים משפט אחד מהדף, ומעמידים אותו מול ארבע השאלות, אחת אחרי השנייה. תתחילי מהמשפט הראשון שכתבת. כשמסיימים אותו, ממשיכים למשפט הבא.</p>
-<p>אל תמהרי. שאלי, שתקי, וחכי לתשובה שעולה מבפנים.</p>
+<div class="step" data-t="שאלה 1">
+<p class="kick">עכשיו לוקחים משפט אחד מהדף, מהראשון, ושואלים אותו ארבע שאלות.</p>
+<span class="big">1</span><div class="qt">האם זאת האמת?</div>
+<div class="blk"><span class="lbl">מה זה אומר</span><p>האם המשפט שכתבת נכון, במציאות, עכשיו?</p></div>
+<div class="blk"><span class="lbl">איך עונים</span><p>במילה אחת: כן או לא. אם יש לך "כי" או "אבל", זו כבר לא התשובה. עני שוב, במילה אחת.</p></div>
+<div class="note"><p>אם התשובה היא לא, מדלגים ישר לשאלה 3.</p></div>
+</div>
 
-<div class="q"><span class="n">1</span><div class="qt">האם זאת האמת?</div>
-<p class="how"><b>מה זה אומר:</b> האם המשפט שכתבת נכון, במציאות, עכשיו?</p>
-<p class="how"><b>איך עונים:</b> במילה אחת, כן או לא. אם יש לך "כי" או "אבל", זו כבר לא התשובה. עני שוב, במילה אחת. אם התשובה לא, עוברים ישר לשאלה 3.</p></div>
+<div class="step" data-t="שאלה 2">
+<span class="big">2</span><div class="qt">האם את יכולה לדעת בוודאות שזאת האמת?</div>
+<div class="blk"><span class="lbl">מה זה אומר</span><p>גם אם נראה לך ברור לגמרי, האם את באמת יכולה להיות בטוחה במאה אחוז? האם אפשר אי פעם לדעת בוודאות מה עובר למישהו בראש?</p></div>
+<div class="blk"><span class="lbl">איך עונים</span><p>שוב כן או לא. "לא" היא תשובה טובה ונכונה. אם עדיין כן, זה בסדר, ממשיכים.</p></div>
+</div>
 
-<div class="q"><span class="n">2</span><div class="qt">האם את יכולה לדעת בוודאות שזאת האמת?</div>
-<p class="how"><b>מה זה אומר:</b> גם אם נראה לך ברור לגמרי, האם את באמת יכולה להיות בטוחה במאה אחוז?</p>
-<p class="how"><b>איך עונים:</b> שוב כן או לא. "לא" היא תשובה טובה ונכונה, והיא אפילו הפתעה נעימה. אם עדיין כן, זה בסדר, ממשיכים.</p></div>
+<div class="step" data-t="שאלה 3">
+<span class="big">3</span><div class="qt">איך את מגיבה, מה קורה, כשאת מאמינה למחשבה הזאת?</div>
+<div class="blk"><span class="lbl">מה זה אומר</span><p>מה המחשבה הזאת עושה לך ולאנשים שסביבך?</p></div>
+<div class="blk"><span class="lbl">איך עונים</span><p>כתבי רשימה:</p>
+<ul><li>מה את מרגישה בגוף?</li><li>מה את אומרת לו ומה את עושה?</li><li>איך את מתייחסת אליו ואיך לעצמך?</li><li>אילו תמונות עולות מהעבר ומהעתיד?</li><li>האם עולה צורך לאכול, לקנות, לגלול בטלפון או לברוח?</li><li>האם המחשבה הזאת מביאה שלווה או מתח?</li></ul></div>
+</div>
 
-<div class="q"><span class="n">3</span><div class="qt">איך את מגיבה, מה קורה, כשאת מאמינה למחשבה הזאת?</div>
-<p class="how"><b>מה זה אומר:</b> מה המחשבה הזאת עושה לך ולאנשים שסביבך?</p>
-<p class="how"><b>איך עונים:</b> כתבי רשימה. מה את מרגישה בגוף? מה את אומרת לו, ומה את עושה? איך את מתייחסת אליו, ואיך את מתייחסת לעצמך? אילו תמונות עולות מהעבר ומהעתיד? האם עולה צורך לאכול, לקנות, לגלול בטלפון או לברוח? והאם המחשבה הזאת מביאה שלווה או מתח?</p></div>
+<div class="step" data-t="שאלה 4">
+<span class="big">4</span><div class="qt">מי תהיי ללא המחשבה?</div>
+<div class="blk"><span class="lbl">מה זה אומר</span><p>איך היית בסיטואציה הזאת אילו לא הייתה לך בכלל היכולת לחשוב את המחשבה?</p></div>
+<div class="blk"><span class="lbl">איך עונים</span><p>עצמי עיניים ודמייני אותו עושה בדיוק את אותו הדבר, אבל בלי המחשבה. מה את רואה? מה את מרגישה כלפיו? מה עדיף, איתה או בלעדיה?</p></div>
+<div class="note"><p>"אני לא יודעת" היא תשובה לגיטימית.</p></div>
+</div>
 
-<div class="q"><span class="n">4</span><div class="qt">מי תהיי ללא המחשבה?</div>
-<p class="how"><b>מה זה אומר:</b> איך היית בסיטואציה הזאת אילו לא הייתה לך בכלל היכולת לחשוב את המחשבה?</p>
-<p class="how"><b>איך עונים:</b> עצמי עיניים ודמייני אותו עושה בדיוק את אותו הדבר, אבל בלי המחשבה. מה את רואה? מה את מרגישה כלפיו? מה עדיף, איתה או בלעדיה? "אני לא יודעת" היא תשובה לגיטימית.</p></div>
+<div class="step" data-t="ההיפוכים">
+<p class="kick">אחרי ארבע השאלות הופכים את המשפט המקורי.</p>
+<h2>שלושה סוגי היפוך</h2>
+<div class="blk"><span class="lbl">א. היפוך לעצמי</span><p>במקום השם של האדם, כתבי "אני". במקום "הוא" או "היא", כתבי "אני".</p></div>
+<div class="blk"><span class="lbl">ב. היפוך לאחר</span><p>מחליפים בין הנושא למושא. "הוא לא מקשיב לי" הופך ל"אני לא מקשיבה לו".</p></div>
+<div class="blk"><span class="lbl">ג. היפוך להפך</span><p>הופכים את המשפט ב־180 מעלות, להפך הגמור שלו.</p></div>
+</div>
 
-<h2>שלב 3: ההיפוכים</h2>
-<p>עכשיו הופכים את המשפט המקורי. כותבים אותו מחדש בכיוון ההפוך, ובודקים אם גם ההפך נכון, באותה מידה או יותר.</p>
-<div class="q"><span class="n">א</span><div class="qt">היפוך לעצמי</div>
-<p class="how">במקום השם של האדם, כתבי "אני". במקום "הוא" או "היא", כתבי "אני".</p></div>
-<div class="q"><span class="n">ב</span><div class="qt">היפוך לאחר</div>
-<p class="how">מחליפים בין הנושא למושא. "הוא לא מקשיב לי" הופך ל"אני לא מקשיבה לו".</p></div>
-<div class="q"><span class="n">ג</span><div class="qt">היפוך להפך</div>
-<p class="how">הופכים את המשפט ב־180 מעלות, להפך הגמור שלו.</p></div>
-
-<h3>איך מוצאים שלוש דוגמאות</h3>
+<div class="step" data-t="שלוש דוגמאות">
+<h2>איך מוצאים שלוש דוגמאות</h2>
 <ol>
 <li>קראי את ההיפוך בקול, והחזירי את עצמך לאותה סיטואציה בדיוק.</li>
 <li>שאלי: "איפה זה נכון? מתי, בסיטואציה הזאת, זה קרה?"</li>
-<li>מצאי לפחות שלוש דוגמאות ספציפיות ואמיתיות. אם הדוגמה לא ממש נכונה, אל תכריחי אותה.</li>
-<li>זה לא כדי להאשים את עצמך או להרגיש אשמה. זה כדי לגלות אפשרויות שמביאות לך שלווה.</li>
+<li>מצאי לפחות שלוש דוגמאות ספציפיות ואמיתיות לכל היפוך.</li>
+<li>זה לא כדי להאשים את עצמך. זה כדי לגלות אפשרויות שמביאות לך שלווה.</li>
 </ol>
-<div class="box"><p>לא לכל משפט יש שלושה היפוכים, ולפעמים יש יותר. היפוך שלא נשמע הגיוני, לא צריך לכפות. כל היפוך מתחילים מהמשפט המקורי.</p></div>
+<div class="note"><p>לא לכל משפט יש שלושה היפוכים. היפוך שלא נשמע הגיוני, לא צריך לכפות.</p></div>
+<h3>המשפט השישי</h3>
+<p>"אני לעולם לא רוצה..." הופך ל"אני מוכנה ש..." ול"אני מצפה בכליון עיניים ל...". למשל, "אני לעולם לא רוצה שפול ישקר לי שוב" הופך ל"אני מוכנה שפול ישקר לי שוב" ול"אני מצפה בכליון עיניים שפול ישקר לי שוב".</p>
+</div>
 
-<h3>המשפט השישי הוא יוצא דופן</h3>
-<p>"אני לעולם לא רוצה..." הופך ל"אני מוכנה ש..." ול"אני מצפה בכליון עיניים ל...". למשל, "אני לעולם לא רוצה שפול ישקר לי שוב" הופך ל"אני מוכנה שפול ישקר לי שוב" ול"אני מצפה בכליון עיניים שפול ישקר לי שוב". גם כאן מחפשים שלוש דוגמאות לכל היפוך.</p>
+<div class="step" data-t="דוגמה מלאה, א">
+<p class="kick">ביירון קייטי כתבה על בעלה השני, פול.</p>
+<h2>"פול לא מקשיב לי"</h2>
+<div class="ex"><span class="lbl">1. האם זאת האמת?</span><p>כן.</p></div>
+<div class="ex"><span class="lbl">2. האם אני יכולה לדעת בוודאות שזאת האמת?</span><p>האם אפשר אי פעם לדעת בוודאות מתי מישהו מקשיב? אולי הוא מקשיב גם כשנדמה לי שלא. התשובה היא לא.</p></div>
+<div class="ex"><span class="lbl">3. איך אני מגיבה כשאני מאמינה למחשבה הזאת?</span><p>אני מרגישה תסכול ובחילה. אני נועצת בו מבט, קוטעת אותו, מענישה אותו ומתעלמת ממנו. אני מדברת יותר מהר ויותר חזק ומנסה להכריח אותו להקשיב. אני נסגרת, מתבודדת, צופה בטלוויזיה ימים שלמים, ומרגישה מדוכאת, נפרדת, מלאת תרעומת ובודדה.</p></div>
+<div class="ex"><span class="lbl">4. מי הייתי בלי המחשבה?</span><p>אני עוצמת עיניים ומדמיינת אותו לא מקשיב, אבל בלי המחשבה שהוא לא מקשיב ושהוא בכלל צריך להקשיב. אני רואה אותו כמו שהוא. אני רגועה, ויכולה להבין את המצב ולפעול בצורה נכונה.</p></div>
+</div>
 
-<h2>דוגמה מלאה</h2>
-<p>ביירון קייטי כתבה על בעלה השני, פול. המשפט שנחקר כאן: <b style="color:#fff">"פול לא מקשיב לי"</b>.</p>
-<div class="ex"><p><span class="lab">שאלה 1. האם זאת האמת?</span><br>כן.</p></div>
-<div class="ex"><p><span class="lab">שאלה 2. האם אני יכולה לדעת בוודאות שזאת האמת?</span><br>האם אי פעם אפשר לדעת בוודאות מתי מישהו מקשיב ומתי לא? אולי הוא מקשיב גם כשנדמה לי שלא. התשובה היא לא.</p></div>
-<div class="ex"><p><span class="lab">שאלה 3. איך אני מגיבה כשאני מאמינה שפול לא מקשיב לי?</span><br>אני מרגישה תסכול ובחילה. אני נועצת בו מבט. אני קוטעת אותו. אני מענישה אותו, מתעלמת ממנו ומאבדת את הסבלנות. אני מדברת יותר מהר ויותר חזק ומנסה להכריח אותו להקשיב. אני נסגרת, מתבודדת, צופה בטלוויזיה ימים שלמים, ומרגישה מדוכאת, נפרדת, מלאת תרעומת ובודדה.</p></div>
-<div class="ex"><p><span class="lab">שאלה 4. מי הייתי בלי המחשבה שפול לא מקשיב לי?</span><br>אני עוצמת עיניים ומדמיינת אותו לא מקשיב, אבל בלי המחשבה שהוא לא מקשיב ושהוא בכלל צריך להקשיב. אני רואה אותו כמו שהוא. אני רגועה, ויכולה להבין את המצב ולפעול בצורה נכונה.</p></div>
-<div class="ex"><p><span class="lab">היפוך לעצמי: "אני לא מקשיבה לעצמי"</span><br>דוגמה אחת: באותה סיטואציה איבדתי שליטה רגשית והלב שלי דפק חזק.</p></div>
-<div class="ex"><p><span class="lab">היפוך לאחר: "אני לא מקשיבה לפול"</span><br>למצוא שלוש דוגמאות לכך שלא הקשבתי לו, מהנקודה שלו. וכשאני חושבת שהוא לא מקשיב לי, האם אני מקשיבה לו?</p></div>
-<div class="ex"><p><span class="lab">היפוך להפך: "פול כן מקשיב לי"</span><br>דוגמה: הוא כיבה את הסיגריה. אולי הוא ידליק עוד אחת בעוד חמש דקות, אבל באותו רגע, אף שאמר לי שלא אכפת לו מהבריאות שלו, הוא כנראה הקשיב.</p></div>
-<p>אחרי ההיפוכים ממשיכים באותה דרך למשפט הבא בדף העבודה, ואחריו לכל המשפטים האחרים.</p>
+<div class="step" data-t="דוגמה מלאה, ב">
+<h2>ההיפוכים של הדוגמה</h2>
+<div class="ex"><span class="lbl">לעצמי: "אני לא מקשיבה לעצמי"</span><p>דוגמה אחת: באותה סיטואציה איבדתי שליטה רגשית והלב שלי דפק חזק.</p></div>
+<div class="ex"><span class="lbl">לאחר: "אני לא מקשיבה לפול"</span><p>מוצאים שלוש דוגמאות לכך שלא הקשבתי לו, מהנקודה שלו. וכשאני חושבת שהוא לא מקשיב לי, האם אני מקשיבה לו?</p></div>
+<div class="ex"><span class="lbl">להפך: "פול כן מקשיב לי"</span><p>דוגמה: הוא כיבה את הסיגריה. אולי הוא ידליק עוד אחת בעוד חמש דקות, אבל באותו רגע, אף שאמר לי שלא אכפת לו מהבריאות שלו, הוא כנראה הקשיב.</p></div>
+<div class="note"><p>אחר כך ממשיכים באותה דרך למשפט הבא בדף העבודה, ולכל שאר המשפטים.</p></div>
+</div>
 
-<p><a class="go" href="#book">לספרון המלא בעברית</a></p>
-<p class="src">הדוגמה והניסוח של ארבע השאלות והיפוכים מבוססים על "העבודה" של ביירון קייטי, thework.com.</p>
-
-</section>
-<section class="panel" id="p-book">
-<h2>הספרון, בעברית</h2><p>התרגום בעבודה. עוד רגע זה כאן.</p>
-</section>
+</div></section>
+<section class="panel" id="p-book"><div id="bk-host"></div><div hidden>
+<article class="chap" data-t="בקרוב"><p>בקרוב.</p></article>
+</div></section>
 </main>
 <script>
 (function(){
-  function show(){
-    var h=(location.hash||'#exercise').replace('#','');
-    if(h!=='book'&&h!=='exercise')h='exercise';
-    ['book','exercise'].forEach(function(k){
-      document.getElementById('p-'+k).classList.toggle('on',k===h);
-      document.getElementById('t-'+k).classList.toggle('on',k===h);
-    });
-    document.title=(h==='book'?'הספרון המלא':'התרגיל של נינה')+' | העבודה של ביירון קייטי';
+  var ex=[].slice.call(document.querySelectorAll('#p-exercise .step'));
+  var ch=[].slice.call(document.querySelectorAll('#p-book .chap'));
+  var exHost=document.getElementById('ex-host'), bkHost=document.getElementById('bk-host');
+  function top(){var t=document.querySelector('.tabs');window.scrollTo(0,t.offsetTop);}
+  function go(h){location.hash=h;}
+  function renderEx(n){
+    n=Math.max(1,Math.min(ex.length,n));
+    var s=ex[n-1];
+    var pct=(n/ex.length*100).toFixed(0);
+    exHost.innerHTML='<div class="prog"><div class="row"><span>שלב '+n+' מתוך '+ex.length+'</span><span>'+s.getAttribute('data-t')+'</span></div><div class="bar"><i style="width:'+pct+'%"></i></div></div><div class="screen">'+s.innerHTML+'</div><div class="nav">'+
+      (n>1?'<a class="btn" href="#exercise-'+(n-1)+'">חזרה</a>':'<span class="btn dis">חזרה</span>')+
+      (n<ex.length?'<a class="btn pri wide" href="#exercise-'+(n+1)+'">הבא</a>':'<a class="btn pri wide" href="#book">לספרון המלא</a>')+'</div>';
   }
-  window.addEventListener('hashchange',function(){show();var t=document.querySelector('.tabs');window.scrollTo(0,t.offsetTop);});
-  show();
+  function renderBook(n){
+    if(!n){
+      var h='<div class="bhead"><h2>הספרון המלא</h2><p>בחרי פרק. כל פרק הוא מסך אחד.</p></div><ol class="idx">';
+      ch.forEach(function(c,i){h+='<li><a href="#book-'+(i+1)+'"><span class="no">'+(i+1)+'</span><span class="tt">'+c.getAttribute('data-t')+'</span><span class="ar">&#8249;</span></a></li>';});
+      h+='</ol><div class="src">התרגום לעברית מבוסס על "העבודה של ביירון קייטי: מבוא" (The Work of Byron Katie: An Introduction), &copy; 2017 Byron Katie International, Inc. המקור באנגלית באתר <a href="https://thework.com">thework.com</a>. המונחים נלקחו מהספרון הרשמי בעברית, <a href="https://thework.com/hebrew">thework.com/hebrew</a>.</div>';
+      bkHost.innerHTML=h;return;
+    }
+    n=Math.max(1,Math.min(ch.length,n));
+    var c=ch[n-1];
+    bkHost.innerHTML='<div class="prog"><div class="row"><span>פרק '+n+' מתוך '+ch.length+'</span><a href="#book" style="color:var(--blue2)">תוכן העניינים</a></div><div class="bar"><i style="width:'+(n/ch.length*100).toFixed(0)+'%"></i></div></div><div class="screen chap-body"><h2>'+c.getAttribute('data-t')+'</h2>'+c.innerHTML+'</div><div class="nav">'+
+      (n>1?'<a class="btn" href="#book-'+(n-1)+'">הקודם</a>':'<a class="btn" href="#book">תוכן</a>')+
+      (n<ch.length?'<a class="btn pri wide" href="#book-'+(n+1)+'">הבא</a>':'<a class="btn pri wide" href="#book">לתוכן העניינים</a>')+'</div>';
+  }
+  function route(){
+    var m=(location.hash||'#exercise-1').replace('#','').match(/^(book|exercise)(?:-(\d+))?$/);
+    var tab=m?m[1]:'exercise', n=m&&m[2]?parseInt(m[2],10):0;
+    ['book','exercise'].forEach(function(k){
+      document.getElementById('p-'+k).classList.toggle('on',k===tab);
+      document.getElementById('t-'+k).classList.toggle('on',k===tab);
+    });
+    if(tab==='exercise')renderEx(n||1);else renderBook(n);
+    document.title='להציל את מה שנשאר | '+(tab==='book'?'הספרון המלא':'התרגיל של נינה');
+  }
+  var first=true;
+  window.addEventListener('hashchange',function(){route();top();});
+  route();
 })();
-</script>
+<\/script>
 </body>
 </html>

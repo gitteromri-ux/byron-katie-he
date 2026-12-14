@@ -8,52 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#000;--ink:#fff;--blue:#bfe3ff;--blue2:#8cc6f0;--line:#1c3a52}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--blue);font-family:'Heebo',system-ui,sans-serif;font-size:23px;line-height:1.75;overflow-x:hidden}
-h1,h2,h3,.disp{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:var(--ink);line-height:1.25;letter-spacing:0}
-.wrap{max-width:760px;margin:0 auto;padding:0 22px}
-.hero{display:flex;flex-direction:row;align-items:flex-end;gap:6px;max-width:900px;margin:0 auto;padding:28px 22px 0}
-.hero .txt{flex:1;padding-bottom:34px;min-width:0}
-.hero .kick{font-family:'Playfair Display',serif;font-style:italic;color:var(--blue2);font-size:22px;margin:0 0 10px}
-.hero h1{font-size:50px;margin:0 0 14px}
-.hero p.sub{margin:0;font-size:24px;color:var(--blue)}
-.hero .ph{flex:0 0 auto;width:44vw;max-width:237px;position:relative;line-height:0}
-.hero .ph img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 62%,transparent 100%),linear-gradient(to left,#000 70%,transparent 100%);mask-composite:intersect;filter:saturate(.9)}
-.tabs{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:0}
-.tabs a{flex:1;max-width:380px;text-align:center;padding:16px 8px;color:var(--blue2);text-decoration:none;font-family:'Frank Ruhl Libre',serif;font-size:24px;font-weight:700;border-bottom:3px solid transparent}
-.tabs a.on{color:#fff;border-bottom-color:var(--blue)}
-.panel{display:none;padding:34px 0 80px}
-.panel.on{display:block}
-h2{font-size:38px;margin:54px 0 14px}
-h3{font-size:30px;margin:38px 0 10px}
-p{margin:0 0 18px}
-.q{border-top:1px solid var(--line);padding:24px 0 6px;margin-top:26px}
-.q .n{font-family:'Playfair Display',serif;font-style:italic;font-size:60px;line-height:1;color:var(--blue2);display:block}
-.q .qt{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;font-weight:700;color:#fff;font-size:33px;line-height:1.3;margin:6px 0 12px}
-.how{color:var(--blue);margin:0 0 12px}
-.how b{color:#fff;font-weight:700}
-.quote{font-family:'Playfair Display','Frank Ruhl Libre',serif;font-style:italic;color:#fff;font-size:32px;line-height:1.4;border-right:3px solid var(--blue);padding:4px 18px 4px 0;margin:30px 0}
-.quote small{display:block;color:var(--blue2);font-size:20px;margin-top:6px;font-style:normal;font-family:'Heebo',sans-serif}
-.box{border:1px solid var(--line);padding:18px 20px;margin:22px 0;border-radius:4px}
-.box p:last-child{margin:0}
-.ex{background:#06121b;border:1px solid var(--line);padding:6px 20px 12px;margin:18px 0;border-radius:4px}
-.ex .lab{color:#fff;font-weight:700}
-ol,ul{padding:0 26px 0 0;margin:0 0 18px}
-li{margin-bottom:10px}
-.ws{margin:0;padding:0;list-style:none}
-.ws li{border-top:1px solid var(--line);padding:14px 0}
-.ws .s{color:#fff;font-weight:500}
-.blank{color:var(--blue2)}
-.src{font-size:19px;color:var(--blue2);border-top:1px solid var(--line);margin-top:56px;padding-top:20px}
-.src a{color:var(--blue)}
-a{color:var(--blue)}
-.go{display:inline-block;margin-top:8px;color:#000;background:var(--blue);padding:12px 22px;text-decoration:none;font-weight:700;border-radius:3px;font-size:21px}
-.sq{color:var(--blue2);font-size:21px}
-@media(min-width:700px){body{font-size:24px}.hero h1{font-size:68px}.hero{padding-top:48px}}
-</style>
+<style>@@CSS@@</style>
 </head>
 <body>
 <header class="hero">
@@ -68,27 +23,13 @@ a{color:var(--blue)}
   <a href="#book" id="t-book">הספרון המלא</a>
 </nav>
 <main class="wrap">
-<section class="panel" id="p-exercise">
+<section class="panel" id="p-exercise"><div id="ex-host"></div><div hidden>
 @@EXERCISE@@
-</section>
-<section class="panel" id="p-book">
+</div></section>
+<section class="panel" id="p-book"><div id="bk-host"></div><div hidden>
 @@BOOK@@
-</section>
+</div></section>
 </main>
-<script>
-(function(){
-  function show(){
-    var h=(location.hash||'#exercise').replace('#','');
-    if(h!=='book'&&h!=='exercise')h='exercise';
-    ['book','exercise'].forEach(function(k){
-      document.getElementById('p-'+k).classList.toggle('on',k===h);
-      document.getElementById('t-'+k).classList.toggle('on',k===h);
-    });
-    document.title=(h==='book'?'הספרון המלא':'התרגיל של נינה')+' | העבודה של ביירון קייטי';
-  }
-  window.addEventListener('hashchange',function(){show();var t=document.querySelector('.tabs');window.scrollTo(0,t.offsetTop);});
-  show();
-})();
-</script>
+<script>@@JS@@<\/script>
 </body>
 </html>
