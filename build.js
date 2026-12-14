@@ -1,0 +1,1 @@
+const fs=require('fs');const d=__dirname;let t=fs.readFileSync(d+'/tpl.html','utf8');t=t.replace('@@EXERCISE@@',()=>fs.readFileSync(d+'/exercise.frag','utf8')).replace('@@BOOK@@',()=>fs.readFileSync(d+'/book.frag','utf8'));fs.writeFileSync(d+'/index.html',t);
