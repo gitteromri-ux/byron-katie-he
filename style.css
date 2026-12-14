@@ -64,3 +64,5 @@ a{color:var(--blue)}
 
 .vid{display:flex;justify-content:center;margin:6px 0 10px}
 .vid video{display:block;width:100%;max-width:calc((100vh - 440px) * 0.5625);min-width:160px;aspect-ratio:9/16;max-height:calc(100vh - 440px);border-radius:14px;background:#050c12;border:1px solid var(--line);object-fit:cover}
+.qs{list-style:none;padding:0}
+.qs li{border-top:1px solid var(--line);padding:12px 0;margin:0}
