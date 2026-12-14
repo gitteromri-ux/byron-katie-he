@@ -1,10 +1,6 @@
-<div class="step" data-t="">
-<div class="vid"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
-</div>
-
-
 <div class="step" data-t="לפני שמתחילות">
 <h2>לפני שמתחילות</h2>
+<div class="vid side"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
 <div class="quote">שפטי את רעך, כתבי את זה.<br>שאלי ארבע שאלות, הפכי את זה.<small>ביירון קייטי</small></div>
 <p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. את צריכה עט, דף, ועשר דקות של שקט.</p>
 <ol>
@@ -12,6 +8,7 @@
 <li>בחרי מישהו שעדיין לא סלחת לו עד הסוף. משם ההתחלה הכי חזקה.</li>
 <li>עדיין לא כותבים על עצמך. כותבים על האדם האחר.</li>
 </ol>
+<div style="clear:both"></div>
 </div>
 
 <div class="step" data-t="דף העבודה">

@@ -76,6 +76,9 @@ a{color:var(--blue)}
 .vid video{display:block;width:100%;max-width:calc((100vh - 440px) * 0.5625);min-width:160px;aspect-ratio:9/16;max-height:calc(100vh - 440px);border-radius:14px;background:#050c12;border:1px solid var(--line);object-fit:cover}
 .qs{list-style:none;padding:0}
 .qs li{border-top:1px solid var(--line);padding:12px 0;margin:0}
+.vid.side{float:left;display:block;width:42%;max-width:300px;margin:4px 22px 14px 0}
+.vid.side video{width:100%;max-width:none;min-width:0;max-height:none;aspect-ratio:9/16;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 0 1px rgba(150,200,255,.12)}
+@media(min-width:700px){.vid.side{width:34%;margin-right:36px}}
 </style>
 </head>
 <body>
@@ -92,13 +95,9 @@ a{color:var(--blue)}
 </nav>
 <main class="wrap">
 <section class="panel" id="p-exercise"><div id="ex-host"></div><div hidden>
-<div class="step" data-t="">
-<div class="vid"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
-</div>
-
-
 <div class="step" data-t="לפני שמתחילות">
 <h2>לפני שמתחילות</h2>
+<div class="vid side"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
 <div class="quote">שפטי את רעך, כתבי את זה.<br>שאלי ארבע שאלות, הפכי את זה.<small>ביירון קייטי</small></div>
 <p>"העבודה" היא דרך לחקור מחשבה שמלחיצה אותך. את צריכה עט, דף, ועשר דקות של שקט.</p>
 <ol>
@@ -106,6 +105,7 @@ a{color:var(--blue)}
 <li>בחרי מישהו שעדיין לא סלחת לו עד הסוף. משם ההתחלה הכי חזקה.</li>
 <li>עדיין לא כותבים על עצמך. כותבים על האדם האחר.</li>
 </ol>
+<div style="clear:both"></div>
 </div>
 
 <div class="step" data-t="דף העבודה">
