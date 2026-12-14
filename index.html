@@ -71,6 +71,9 @@ ol.ws li{border-top:1px solid var(--line);padding:16px 0;margin:0}
 .bhead p{margin:0 0 28px}
 a{color:var(--blue)}
 @media(min-width:700px){body{font-size:24px}.hero h1{font-size:72px}.hero{padding-top:48px}.screen h2{font-size:46px}}
+
+.vid{display:flex;justify-content:center;margin:6px 0 10px}
+.vid video{display:block;width:100%;max-width:calc((100vh - 300px) * 0.5625);min-width:180px;aspect-ratio:9/16;max-height:calc(100vh - 300px);border-radius:14px;background:#050c12;border:1px solid var(--line);object-fit:cover}
 </style>
 </head>
 <body>
@@ -87,6 +90,11 @@ a{color:var(--blue)}
 </nav>
 <main class="wrap">
 <section class="panel" id="p-exercise"><div id="ex-host"></div><div hidden>
+<div class="step" data-t="הסרטון של נינה">
+<h2>הסרטון שלך, נינה</h2>
+<div class="vid"><video playsinline controls preload="metadata" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
+</div>
+
 
 <div class="step" data-t="לפני שמתחילות">
 <h2>לפני שמתחילות</h2>
