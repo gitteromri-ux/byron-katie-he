@@ -63,4 +63,4 @@ a{color:var(--blue)}
 @media(min-width:700px){body{font-size:24px}.hero h1{font-size:72px}.hero{padding-top:48px}.screen h2{font-size:46px}}
 
 .vid{display:flex;justify-content:center;margin:6px 0 10px}
-.vid video{display:block;width:100%;max-width:calc((100vh - 300px) * 0.5625);min-width:180px;aspect-ratio:9/16;max-height:calc(100vh - 300px);border-radius:14px;background:#050c12;border:1px solid var(--line);object-fit:cover}
+.vid video{display:block;width:100%;max-width:calc((100vh - 440px) * 0.5625);min-width:160px;aspect-ratio:9/16;max-height:calc(100vh - 440px);border-radius:14px;background:#050c12;border:1px solid var(--line);object-fit:cover}
