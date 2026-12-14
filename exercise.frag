@@ -1,6 +1,6 @@
 <div class="step" data-t="הסרטון של נינה">
 <h2>הסרטון שלך, נינה</h2>
-<div class="vid"><video playsinline controls preload="metadata" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
+<div class="vid"><video id="ninavid" autoplay muted loop playsinline controls preload="auto" poster="nina-video-poster.jpg"><source src="nina.mp4" type="video/mp4"></video></div>
 </div>
 
 

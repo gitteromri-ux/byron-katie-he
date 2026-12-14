@@ -40,3 +40,7 @@
   window.addEventListener('hashchange',function(){route();top();});
   route();
 })();
+
+(function(){var v=document.getElementById('ninavid');if(!v)return;function p(){var r=v.getBoundingClientRect();if(r.width>0&&r.top<innerHeight&&r.bottom>0){v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){});}}
+['click','hashchange','scroll','touchend'].forEach(function(e){addEventListener(e,function(){setTimeout(p,150)},{passive:true})});setTimeout(p,300);
+if('IntersectionObserver'in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)p();})}).observe(v);}})();
